@@ -12,3 +12,10 @@ spring:
       path: /h2
   profiles:
     include:
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5433/msApplications
+    username: springuser
+    password: 123456
+  sql:
+    init:
+      mode: always
